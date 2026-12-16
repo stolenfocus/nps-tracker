@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T19:01:01.401056",
+  "count": 1,
+  "summary": {
+    "신규": 1
+  },
+  "highlights": [
+    "현대제철"
+  ],
+  "disclosures": [
+    {
+      "stock_name": "현대제철",
+      "stock_code": "004020",
+      "change_type": "신규",
+      "stake_pct": "10.01",
+      "stake_change": "10.01",
+      "stake_prev_pct": null,
+      "ref_price": 29650,
+      "ref_date": "20261216",
+      "per": -570.19,
+      "pbr": 0.2,
+      "eps": 425,
+      "bps": 147414,
+      "roe": 0.29,
+      "debt_ratio": 75.7,
+      "revenue_growth": 2.9,
+      "op_profit_growth": -8.77,
+      "fin_period": "202609",
+      "ev_ebitda": 6.89,
+      "ebitda": 13894,
+      "sector": "금속",
+      "listed_shares": 133445785,
+      "financial_ratio_history": [
+        {
+          "period": "202609",
+          "eps": 425,
+          "bps": 147414,
+          "roe": 0.29,
+          "debt_ratio": 75.7,
+          "revenue_growth": 2.9,
+          "op_profit_growth": -8.77
+        },
+        {
+          "period": "202606",
+          "eps": -204,
+          "bps": 152626,
+          "roe": -0.14,
+          "debt_ratio": 75.6,
+          "revenue_growth": 2.94,
+          "op_profit_growth": -11.28
+        },
+        {
+          "period": "202603",
+          "eps": -295,
+          "bps": 148680,
+          "roe": -0.2,
+          "debt_ratio": 76.58,
+          "revenue_growth": 3.17,
+          "op_profit_growth": 0.0
+        },
+        {
+          "period": "202512",
+          "eps": 10,
+          "bps": 148676,
+          "roe": 0.01,
+          "debt_ratio": 73.6,
+          "revenue_growth": -2.12,
+          "op_profit_growth": 37.46
+        },
+        {
+          "period": "202509",
+          "eps": 6,
+          "bps": 146296,
+          "roe": 0.0,
+          "debt_ratio": 71.11,
+          "revenue_growth": -2.1,
+          "op_profit_growth": -14.29
+        }
+      ],
+      "ebitda_history": [
+        {
+          "period": "202609",
+          "ebitda": 13894,
+          "ev_ebitda": 6.89,
+          "eva": 0.0
+        },
+        {
+          "period": "202512",
+          "ebitda": 19811,
+          "ev_ebitda": 6.17,
+          "eva": 0.0
+        },
+        {
+          "period": "202412",
+          "ebitda": 18700,
+          "ev_ebitda": 6.16,
+          "eva": 0.0
+        },
+        {
+          "period": "202312",
+          "ebitda": 24406,
+          "ev_ebitda": 5.46,
+          "eva": 0.0
+        },
+        {
+          "period": "202212",
+          "ebitda": 32050,
+          "ev_ebitda": 4.27,
+          "eva": 0.0
+        }
+      ],
+      "sector_detail": "",
+      "nxt_available": false,
+      "name_eng": "HYUNDAI STEEL COMPANY",
+      "ceo": "이보룡",
+      "homepage": "www.hyundai-steel.com",
+      "established": "19530610",
+      "trades": [
+        {
+          "reason": "33",
+          "trade_date": "20261211",
+          "stock_type": "1",
+          "shares_before": 0,
+          "shares_change": 13313931,
+          "shares_after": 13313931,
+          "unit_price": 0,
+          "estimated": false,
+          "note": "기존보유",
+          "reason_text": "신규보고(+)"
+        },
+        {
+          "reason": "32",
+          "trade_date": "20261211",
+          "stock_type": "1",
+          "shares_before": 13313931,
+          "shares_change": 75417,
+          "shares_after": 13389348,
+          "unit_price": 31529,
+          "estimated": false,
+          "note": "장내매수(+) 10%이상",
+          "reason_text": "신규주요주주(+)"
+        },
+        {
+          "reason": "02",
+          "trade_date": "20261211",
+          "stock_type": "1",
+          "shares_before": 13389348,
+          "shares_change": -26009,
+          "shares_after": 13363339,
+          "unit_price": 31407,
+          "estimated": false,
+          "note": "-",
+          "reason_text": "장내매도(-)"
+        }
+      ],
+      "total_buy_amount": 421161956742,
+      "total_sell_amount": 0,
+      "net_amount": 421161956742,
+      "dart_link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000246",
+      "obligation_date": "20261211",
+      "net_amount_detail": 1560957930,
+      "total_buy_amount_detail": 2377822593,
+      "total_sell_amount_detail": 816864663,
+      "net_amount_basis": "stake"
+    }
+  ]
+}
